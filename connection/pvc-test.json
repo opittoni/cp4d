@@ -1,0 +1,29 @@
+{
+  "ref_catalog_id" : "01a24fbf-7eb5-73f7-bc2d-a946412ffe9b",
+  "datasource_type" : "9f30e3c3-b854-4144-b5c3-98b7a835dc79",
+  "name" : "pvc-test",
+  "flags" : [ "personal_credentials" ],
+  "rov" : {
+    "mode" : 0,
+    "member_roles" : {
+      "1000331001" : {
+        "roles" : [ "OWNER" ],
+        "user_iam_id" : "1000331001"
+      }
+    }
+  },
+  "description" : "",
+  "ref_asset_id" : "01a250df-1b7b-70cf-97ec-c638bffb5608",
+  "properties" : {
+    "volume" : "ibm-product::pvc-test",
+    "access_token" : "",
+    "trust_all_ssl_cert" : "false",
+    "instance_id" : "1796652469597111",
+    "gateway_url" : "https://internal-nginx-svc.ibm-product.svc:12443",
+    "read_timeout" : "300",
+    "inherit_access_token" : "true"
+  },
+  "data_source_definition_searchable" : "internal-nginx-svc.ibm-product.svc|12443|ibm-product::pvc-test",
+  "origin_country" : "us",
+  "tags" : [ "reference" ]
+}

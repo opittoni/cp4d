@@ -1,0 +1,26 @@
+{
+  "data_intg_flow" : {
+    "J2" : [ ],
+    "J3" : [ {
+      "id" : "01a2518f-8967-7620-b9cc-b768289ed3d5",
+      "name" : "pvc-test",
+      "asset_type" : "connection"
+    } ]
+  },
+  "orchestration_flow" : { },
+  "data_intg_subflow" : { },
+  "job" : {
+    "J2.DataStage job" : [ {
+      "id" : "01a25067-8422-766d-bfff-ae12d239930f",
+      "name" : "J2",
+      "asset_type" : "data_intg_flow"
+    } ],
+    "J3.DataStage job" : [ {
+      "id" : "01a250d1-825f-709a-ba5c-8e8322ee5f9e",
+      "name" : "J3",
+      "asset_type" : "data_intg_flow"
+    } ]
+  },
+  "data_intg_parallel_function" : { },
+  "data_intg_custom_stage" : { }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata" : {
+    "name" : "J3.DataStage job",
+    "asset_id" : "01a25191-0259-7790-b49b-6186cb005486",
+    "owner_id" : "1000331001",
+    "version" : 0
+  },
+  "entity" : {
+    "job" : {
+      "asset_ref" : "01a250d1-825f-709a-ba5c-8e8322ee5f9e",
+      "schedule_id" : "",
+      "project_name" : "Projet",
+      "configuration" : {
+        "env_type" : "",
+        "flow_limits" : {
+          "warn_limit" : 100
+        },
+        "env_variables" : [ ],
+        "runPriorityQueue" : "Medium"
+      },
+      "last_run_time" : "deprecated field",
+      "asset_ref_type" : "data_intg_flow",
+      "parameter_sets" : [ ],
+      "last_run_status" : "deprecated field",
+      "retention_policy" : {
+        "days" : 10
+      },
+      "last_run_initiator" : "deprecated field",
+      "schedule_creator_id" : "",
+      "enable_notifications" : true,
+      "future_scheduled_runs" : [ ],
+      "last_run_status_timestamp" : 0,
+      "flow_name" : "J3"
+    }
+  }
+}

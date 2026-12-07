@@ -1,0 +1,62 @@
+{
+  "project" : "Projet",
+  "projectId" : "a7668f7f-7fec-43d0-bbf5-d87fba463429",
+  "created_by" : "cpadmin",
+  "created_at" : "2026-12-07T17:38:33.250605697Z",
+  "environment" : "cp4d",
+  "services_info" : [ {
+    "name" : "ds-canvas",
+    "version" : "540.0.164"
+  }, {
+    "name" : "ds-flows",
+    "version" : "540.0.74"
+  }, {
+    "name" : "ds-codegen",
+    "version" : "540.0.74"
+  }, {
+    "name" : "ds-flow-runtime",
+    "version" : "540.0.36"
+  }, {
+    "name" : "ds-migration",
+    "version" : "540.0.55"
+  }, {
+    "name" : "DSAssets",
+    "version" : "540.0.26"
+  }, {
+    "name" : "ds-cas-lite",
+    "version" : "540.0.22"
+  }, {
+    "name" : "ds-px-runtime",
+    "version" : "540.0.112"
+  } ],
+  "assets" : [ {
+    "name" : "J3.DataStage job",
+    "type" : "job",
+    "location" : ""
+  }, {
+    "name" : "J3",
+    "type" : "px_executables",
+    "location" : "J3"
+  }, {
+    "name" : "J2",
+    "type" : "px_executables",
+    "location" : "J2"
+  }, {
+    "name" : "J3",
+    "type" : "data_intg_flow",
+    "location" : ""
+  }, {
+    "name" : "J2",
+    "type" : "data_intg_flow",
+    "location" : ""
+  }, {
+    "name" : "J2.DataStage job",
+    "type" : "job",
+    "location" : ""
+  }, {
+    "name" : "pvc-test",
+    "type" : "connection",
+    "location" : ""
+  } ],
+  "flow_job_mapping" : [ ]
+}
