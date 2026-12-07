@@ -1,6 +1,11 @@
 {
   "data_intg_flow" : {
-    "J2" : [ ]
+    "J2" : [ ],
+    "J3" : [ {
+      "id" : "01a2518f-8967-7620-b9cc-b768289ed3d5",
+      "name" : "pvc-test",
+      "asset_type" : "connection"
+    } ]
   },
   "orchestration_flow" : { },
   "data_intg_subflow" : { },

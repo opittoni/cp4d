@@ -2,7 +2,7 @@
   "project" : "Projet",
   "projectId" : "a7668f7f-7fec-43d0-bbf5-d87fba463429",
   "created_by" : "cpadmin",
-  "created_at" : "2026-12-07T12:09:53.476027633Z",
+  "created_at" : "2026-12-07T17:35:17.554978926Z",
   "environment" : "cp4d",
   "services_info" : [ {
     "name" : "ds-canvas",
@@ -30,9 +30,21 @@
     "version" : "540.0.112"
   } ],
   "assets" : [ {
+    "name" : "J3.DataStage job",
+    "type" : "job",
+    "location" : ""
+  }, {
+    "name" : "J3",
+    "type" : "px_executables",
+    "location" : "J3"
+  }, {
     "name" : "J2",
     "type" : "px_executables",
     "location" : "J2"
+  }, {
+    "name" : "J3",
+    "type" : "data_intg_flow",
+    "location" : ""
   }, {
     "name" : "J2",
     "type" : "data_intg_flow",
