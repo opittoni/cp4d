@@ -1,0 +1,37 @@
+{
+  "metadata" : {
+    "name" : "J2.DataStage job",
+    "asset_id" : "01a25068-2803-70da-87ed-4693f3e9110a",
+    "owner_id" : "1000331001",
+    "version" : 0
+  },
+  "entity" : {
+    "job" : {
+      "asset_ref" : "01a25067-8422-766d-bfff-ae12d239930f",
+      "schedule_id" : "",
+      "project_name" : "Projet",
+      "configuration" : {
+        "env_id" : "01a25043-569e-76df-af76-b3b14d5feb51",
+        "env_type" : "datastage",
+        "flow_limits" : {
+          "warn_limit" : 100
+        },
+        "env_variables" : [ ],
+        "runPriorityQueue" : "Medium"
+      },
+      "last_run_time" : "deprecated field",
+      "asset_ref_type" : "data_intg_flow",
+      "parameter_sets" : [ ],
+      "last_run_status" : "deprecated field",
+      "retention_policy" : {
+        "days" : 10
+      },
+      "last_run_initiator" : "deprecated field",
+      "schedule_creator_id" : "",
+      "enable_notifications" : true,
+      "future_scheduled_runs" : [ ],
+      "last_run_status_timestamp" : 0,
+      "flow_name" : "J2"
+    }
+  }
+}
