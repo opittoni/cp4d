@@ -15,6 +15,11 @@
       "name" : "J2",
       "asset_type" : "data_intg_flow"
     } ],
+    "J3 Job" : [ {
+      "id" : "01a250d1-825f-709a-ba5c-8e8322ee5f9e",
+      "name" : "J3",
+      "asset_type" : "data_intg_flow"
+    } ],
     "J3.DataStage job" : [ {
       "id" : "01a250d1-825f-709a-ba5c-8e8322ee5f9e",
       "name" : "J3",

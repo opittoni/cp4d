@@ -6,13 +6,13 @@
   "encrypted" : null,
   "directoryAsset" : null,
   "space-id" : null,
-  "commit-time" : "2026-12-07T05:39:51Z",
-  "commit-sha" : "e37d04d918e30ccfb680319b0de465e07119e2f8",
+  "commit-time" : "2026-12-08T10:36:54Z",
+  "commit-sha" : "f4c5eedf6608bc29f1c45dc614875a96c92aaa04",
   "readme" : {
     "id" : null,
     "name" : "DataStage-README.json",
-    "sha" : "9083162ca1e9255879f1214c8b5afebd13d21b0e",
-    "size" : 1303,
+    "sha" : "069493a2c338b321194d01aee7ac491171e101a8",
+    "size" : 1449,
     "created_at" : null,
     "updated_at" : null,
     "asset_type" : "readme",
@@ -68,6 +68,20 @@
       "git_user" : "opittoni",
       "git_updatetime" : null
     },
+    "J3 Job" : {
+      "id" : "01a254eb-40a2-74a4-92f9-d4e63746ff0a",
+      "name" : "J3 Job",
+      "sha" : "e8a1eb1c6a0c217390172f895d445e3b278d9a14",
+      "size" : 1041,
+      "created_at" : "2026-12-08T09:10:33Z",
+      "updated_at" : "1796721033378",
+      "asset_type" : "job",
+      "resource_key" : "",
+      "iam_id" : "1000331001",
+      "user_name" : "cpadmin",
+      "git_user" : "opittoni",
+      "git_updatetime" : null
+    },
     "J3.DataStage job" : {
       "id" : "01a25191-0259-7790-b49b-6186cb005486",
       "name" : "J3.DataStage job",
@@ -110,7 +124,22 @@
   "data_intg_parallel_function" : { },
   "data_intg_java_library" : { },
   "ds_xml_schema_library" : { },
-  "data_asset" : { },
+  "data_asset" : {
+    "A.txt" : {
+      "id" : "01a254d9-83cf-75fd-8803-2e21f2ebe113",
+      "name" : "A.txt",
+      "sha" : "cb4bc5b5297ddafcf29aa98c71eca1d7db51658b",
+      "size" : 1247,
+      "created_at" : "2026-12-08T08:51:10Z",
+      "updated_at" : "1796719870948",
+      "asset_type" : "data_asset",
+      "resource_key" : "",
+      "iam_id" : "1000331001",
+      "user_name" : "cpadmin",
+      "git_user" : "opittoni",
+      "git_updatetime" : null
+    }
+  },
   "data_intg_data_set" : { },
   "data_intg_file_set" : { },
   "data_intg_message_handler" : { },
